@@ -1,0 +1,7 @@
+[component]
+name = "SigmaOS-git-gui"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "Terminal git client session and repository manager for SigmaOS"
+upstream = []

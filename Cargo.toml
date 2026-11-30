@@ -1,0 +1,16 @@
+[package]
+name = "sigmaos_git_gui"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Terminal git client session and repository manager for SigmaOS"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+dirs = "7.0.0"
+
+[[bin]]
+name = "sigmaos-git-gui"
+path = "src/main.rs"
