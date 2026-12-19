@@ -1,6 +1,6 @@
 ---
 name: sigmaos-git-gui-maintenance
-description: Maintain SigmaOS-git-gui (system): Terminal git client session and repository manager for SigmaOS
+description: "Maintain SigmaOS-git-gui (system): Terminal git client session and repository manager for SigmaOS"
 ---
 
 # SigmaOS-git-gui Maintenance & Parity Skill
