@@ -1,23 +1,35 @@
 # SigmaOS-git-gui
 
-Terminal git client session and repository manager for SigmaOS.
+> Terminal git client — session and repository manager for SigmaOS
 
-## Features
+A TUI/CLI git client: browse repositories, manage pinned/bookmarked repos,
+and run common git operations without leaving the terminal.
 
-- Git session management (open/close, file selection, commit messages)
-- Session state machine (Idle → Browsing → Reviewing → Committing → Pushing)
-- Repository bookmarks with pinning, persisted to `$XDG_STATE_HOME/sigmaos/git-gui/`
-- Full CLI: `open`, `bookmark`, `list`
+## Details
+
+- **Kind:** binary (`sigmaos_git_gui`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
+## Usage
+
+```sh
+sigmaos-git-gui <open|list> [repo-path]
+sigmaos-git-gui bookmark / pinned   # manage saved repos
+sigmaos-git-gui --help
+```
+
 ## See Also
 
-- [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-git](https://github.com/AaryanSinghChauhan09/SigmaOS-git)
+- [SigmaOS-version-control](https://github.com/AaryanSinghChauhan09/SigmaOS-version-control)
