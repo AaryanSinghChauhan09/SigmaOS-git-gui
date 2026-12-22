@@ -6,5 +6,9 @@ language = "rust"
 description = "Terminal git client session and repository manager for SigmaOS"
 upstream = []
 
+[contract]
+provides = ["sigmaos-git-gui"]
+depends_on = []
+
 [maturity]
 status = "implemented"

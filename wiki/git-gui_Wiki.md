@@ -6,7 +6,7 @@ Terminal git client session and repository manager for SigmaOS
 
 SigmaOS-git-gui is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-git-gui`
 
 **Depends on:** (none)
 
