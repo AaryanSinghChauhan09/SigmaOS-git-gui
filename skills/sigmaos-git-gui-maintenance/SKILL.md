@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-git-gui` code, tests, manifests, or d
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-git-gui" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
