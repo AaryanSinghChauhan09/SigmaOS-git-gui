@@ -31,5 +31,5 @@ sigmaos-git-gui --help
 
 ## See Also
 
-- [SigmaOS-git](https://github.com/AaryanSinghChauhan09/SigmaOS-git)
-- [SigmaOS-version-control](https://github.com/AaryanSinghChauhan09/SigmaOS-version-control)
+- [SigmaOS-git-gui](https://github.com/AaryanSinghChauhan09/SigmaOS-git-gui)
+- [SigmaOS-git-gui](https://github.com/AaryanSinghChauhan09/SigmaOS-git-gui)
