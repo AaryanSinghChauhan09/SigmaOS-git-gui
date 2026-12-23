@@ -11,4 +11,4 @@ provides = ["sigmaos-git-gui"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
